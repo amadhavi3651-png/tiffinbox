@@ -1,0 +1,6 @@
+{
+  "name": "TiffinBox — Ghar jaisa khana, roz.",
+  "description": "Home-style tiffin subscription for students and working professionals in Rasayani, Panvel and Taloja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

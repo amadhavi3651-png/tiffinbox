@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-body: "Nunito Sans", system-ui, -apple-system, sans-serif;
+  --color-brand-orange: #E8871E;
+  --color-brand-orange-hover: #D47612;
+  --color-brand-green: #2F6B3C;
+  --color-brand-green-hover: #24552F;
+  --color-brand-cream: #FFF6E5;
+  --color-brand-surface: #FFFDF8;
+  --color-brand-text: #2B2B2B;
+  --color-brand-muted: #5C554C;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-brand-text);
+    background-color: var(--color-brand-cream);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
